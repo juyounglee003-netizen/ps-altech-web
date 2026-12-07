@@ -48,5 +48,5 @@ python -m http.server 8000
 - 콘텐츠(문구·수치·이미지)는 기존 사이트 그대로 사용했습니다.
 - 영문 오탈자 수정: Manufacuring → Manufacturing, FACITLITY → FACILITY, EXTRUISION → EXTRUSION, Furnance → Furnace, Alluminum → Aluminum
 - 팩스 번호 표기 통일: 031-9894205 → 031-989-4205
-- 기존 사이트에서 '산업재, 소비재' 항목에 자동차 분야 설명이 중복으로 들어가 있어 중복 문단은 제외했습니다.
+- '산업재, 소비재' 설명 문단은 기존 사이트 그대로 두었는데, 자동차 분야 설명과 같은 문구입니다. 전용 문구가 정해지면 `products.html`의 `#industrial` 부분에서 바꾸면 됩니다.
 - 인증서 이미지에 인증서 이름 캡션을 달았습니다 (인증서 원본 기준).
